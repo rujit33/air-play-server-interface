@@ -1,0 +1,13 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+
+  "plugins": [
+    "@dietrichgebert/ponytail",
+    "oh-my-opencode-slim",
+    "opencode-mem",
+    "dynamic-context-pruning",
+    "github:BraveOtter/opencode-design-system"
+  ],
+
+  "instructions": ["./AGENTS.md"]
+}
