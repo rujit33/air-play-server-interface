@@ -6,7 +6,8 @@
     "oh-my-opencode-slim",
     "opencode-mem",
     "dynamic-context-pruning",
-    "github:BraveOtter/opencode-design-system"
+    "github:BraveOtter/opencode-design-system",
+    "@bfirestone45/opencode-frontend-design"
   ],
 
   "instructions": ["./AGENTS.md"]

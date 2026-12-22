@@ -1,0 +1,31 @@
+# AirPlay Server
+
+> AirPlay Server is a free, open-source AirPlay receiver for Windows 10 and 11 (x64). It mirrors an iPhone, iPad, or Mac screen at up to 60 fps, plays lossless ALAC audio, and can send a video-only Clean Feed to OBS or Discord over the local network.
+
+## Key facts
+
+- Latest version: 1.4.1
+- Installer: AirPlayServer-Setup-x64.exe (4.8 MB, Windows x64)
+- System requirements: Windows 10 or later (64-bit), Apple Bonjour for Windows, .NET 10 Desktop Runtime (installed automatically if missing), and both devices on the same Wi-Fi network and subnet
+- License: MIT for repository code; bundled third-party components retain their own licenses
+- Independent, unofficial project; not affiliated with Apple Inc. Apple, AirPlay, iPhone, iPad, and Mac are trademarks of Apple Inc.
+
+## Main page
+
+- [AirPlay Server](https://airplayserver.work.gd/): product overview, three-step setup, quality presets, session shortcuts, Clean Feed workflow for OBS and Discord, privacy controls, system requirements, and FAQ
+
+## Download
+
+- [Windows installer (x64)](https://airplayserver.work.gd/AirPlayServer-Setup-x64.exe): version 1.4.1, 4.8 MB
+- [GitHub Releases](https://github.com/xenos1337/AirPlayServer/releases/latest): portable ZIP and other releases
+
+## Documentation
+
+- [README](https://github.com/xenos1337/AirPlayServer/blob/master/README.md): project documentation and troubleshooting notes
+- [Third-party notices](https://github.com/xenos1337/AirPlayServer/blob/master/THIRD_PARTY_NOTICES.md)
+- [License](https://github.com/xenos1337/AirPlayServer/blob/master/LICENSE)
+
+## Optional
+
+- [Source code](https://github.com/xenos1337/AirPlayServer)
+- [Issue tracker](https://github.com/xenos1337/AirPlayServer/issues)
